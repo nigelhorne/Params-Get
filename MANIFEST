@@ -30,3 +30,4 @@ t/transaction.t
 t/unit.t
 t/validate-strict.t
 t/vars.t
+t/without_ipc_system_simple.t
