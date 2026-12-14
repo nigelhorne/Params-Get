@@ -1,6 +1,6 @@
 Revision history for Params-Get
 
-0.18
+0.18	Mon Dec 14 09:36:55 AM EST 2026
 	[ Fixes ]
 	- The module failed to load where IPC::System::Simple was not installed, which
 	    is not a prerequisite: use autodie qw(:default), as system() is never called
